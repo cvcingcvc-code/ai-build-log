@@ -1,0 +1,14 @@
+# 素材原件：可能含账单、密钥、他人信息，不进公开仓库
+materials/*
+!materials/README.md
+
+# 本地与系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+
+# 编辑器
+.obsidian/
+.vscode/
+.idea/
